@@ -88,9 +88,7 @@ class JSONParamsExtractorNode:
 
 
 NODE_CLASS_MAPPINGS = {
-    "JSONParamsExtractorNode": JSONParamsExtractorNode
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "JSONParamsExtractorNode": "JSON Params Extractor"
 }

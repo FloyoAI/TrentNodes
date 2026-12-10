@@ -297,13 +297,7 @@ class FileListNode:
 
 # Node mappings
 NODE_CLASS_MAPPINGS = {
-    "SmartFileTransferNode": SmartFileTransferNode,
-    "FileCollisionTestNode": FileCollisionTestNode,
-    "FileListNode": FileListNode
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "SmartFileTransferNode": "Smart File Transfer (Auto-Rename)",
-    "FileCollisionTestNode": "Create Text File",
-    "FileListNode": "List Directory Files"
 }

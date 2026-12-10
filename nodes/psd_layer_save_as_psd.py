@@ -192,11 +192,9 @@ class PSDLayerSaveAsPSD:
 
 
 NODE_CLASS_MAPPINGS = {
-    "PSDLayerSaveAsPSD": PSDLayerSaveAsPSD,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "PSDLayerSaveAsPSD": "PSD Layer Save As PSD",
 }
 
 __all__ = [
