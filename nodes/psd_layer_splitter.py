@@ -531,11 +531,9 @@ class PSDLayerSplitter:
 
 
 NODE_CLASS_MAPPINGS = {
-    "PSDLayerSplitter": PSDLayerSplitter,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "PSDLayerSplitter": "PSD Layer Splitter",
 }
 
 __all__ = [

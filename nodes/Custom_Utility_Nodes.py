@@ -258,10 +258,8 @@ class CUN_TextFileLineLoader:
 # NODE MAPPING
 NODE_CLASS_MAPPINGS = {
     "CUN_NumberCounter": CUN_NumberCounter,
-    "CUN_TextFileLineLoader": CUN_TextFileLineLoader,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
     "CUN_NumberCounter": "Number Counter",
-    "CUN_TextFileLineLoader": "Text File Line Loader",
 }

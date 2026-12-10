@@ -256,12 +256,9 @@ class GetLatestImageFromFolder:
 
 
 NODE_CLASS_MAPPINGS = {
-    "GetLatestImageFromFolder": GetLatestImageFromFolder,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "GetLatestImageFromFolder":
-        "Get Latest Image From Folder",
 }
 
 __all__ = [

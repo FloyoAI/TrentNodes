@@ -578,9 +578,7 @@ Scenes detected: {len(scenes)}
 
 # ComfyUI Node Registration
 NODE_CLASS_MAPPINGS = {
-    "ChopCuts": ChopCuts
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "ChopCuts": "Chop Cuts"
 }

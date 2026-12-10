@@ -318,11 +318,9 @@ class PSDLayerLoader:
 
 
 NODE_CLASS_MAPPINGS = {
-    "PSDLayerLoader": PSDLayerLoader,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "PSDLayerLoader": "PSD Layer Loader",
 }
 
 __all__ = [

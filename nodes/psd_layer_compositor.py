@@ -1787,11 +1787,9 @@ class PSDLayerCompositor:
 
 
 NODE_CLASS_MAPPINGS = {
-    "PSDLayerCompositor": PSDLayerCompositor,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "PSDLayerCompositor": "PSD Layer Compositor",
 }
 
 __all__ = [
